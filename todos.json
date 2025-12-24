@@ -1,0 +1,32 @@
+[
+  {
+    "text": "SQLiteで本格DB化",
+    "done": false,
+    "due": "2025-12-26"
+  },
+  {
+    "text": "Webに公開（Render）",
+    "done": false,
+    "due": "2025-12-25"
+  },
+  {
+    "text": "1行ずつ超丁寧に解説",
+    "done": false,
+    "due": "2025-12-30"
+  },
+  {
+    "text": "完了チェック（✔）",
+    "done": true,
+    "due": ""
+  },
+  {
+    "text": "データ保存（ファイル or DB）",
+    "done": true,
+    "due": ""
+  },
+  {
+    "text": "削除ボタンを追加",
+    "done": true,
+    "due": ""
+  }
+]
